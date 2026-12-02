@@ -1,7 +1,6 @@
 # Anolis: A Censorship-Resistant Anonymous Communication System with Zero-Knowledge Streaming Settlements and Asymmetric Rendezvous
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24031117.svg)](https://doi.org/10.5281/zenodo.24031117)
-![Status](https://img.shields.io/badge/Status-Preprint%20%2F%20Working%20Paper-blue)
 
 ---
 
